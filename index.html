@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="game-shell">
+        <div class="hud">
+          <div>
+            <p class="eyebrow">Arcade Mode</p>
+            <h1>Snake</h1>
+          </div>
+          <button id="restartButton" class="restart-button" type="button">
+            Restart
+          </button>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span class="label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="label">Best</span>
+            <strong id="highScore">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="label">Speed</span>
+            <strong id="speed">1x</strong>
+          </div>
+        </div>
+
+        <div class="board-wrap">
+          <canvas
+            id="gameCanvas"
+            class="game-board"
+            width="480"
+            height="480"
+            aria-label="Snake game board"
+          ></canvas>
+          <div id="overlay" class="overlay">
+            <div class="overlay-card">
+              <p id="overlayEyebrow" class="eyebrow">Ready?</p>
+              <h2 id="overlayTitle">Press any arrow key to start</h2>
+              <p id="overlayText">
+                Use arrow keys or WASD to move. Eat fruit, grow longer, and
+                avoid crashing into the wall or yourself.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <p><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> Move</p>
+          <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Also works</p>
+          <p><kbd>Space</kbd> Restart after game over</p>
+        </div>
+
+        <div class="touch-controls" aria-label="Touch controls">
+          <button class="touch-button up" type="button" data-direction="up" aria-label="Move up">
+            ↑
+          </button>
+          <button class="touch-button left" type="button" data-direction="left" aria-label="Move left">
+            ←
+          </button>
+          <button class="touch-button down" type="button" data-direction="down" aria-label="Move down">
+            ↓
+          </button>
+          <button class="touch-button right" type="button" data-direction="right" aria-label="Move right">
+            →
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
